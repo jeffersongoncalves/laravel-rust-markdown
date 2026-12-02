@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-markdown"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Safe GitHub-flavoured Markdown for Laravel for Rust: HTML escaping, unsafe link filtering, heading permalinks"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-markdown"
+keywords = ["laravel", "markdown", "gfm", "commonmark"]
+
+[dependencies]
+laravel-rust = { version = "0.1.3", default-features = false }
+pulldown-cmark = { version = "0.13.6", default-features = false, features = ["html"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
