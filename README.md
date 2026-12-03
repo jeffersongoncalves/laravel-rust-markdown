@@ -2,6 +2,10 @@
 
 # Laravel Rust Markdown
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-markdown?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-markdown/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-markdown/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-markdown/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-markdown?style=flat-square)](LICENSE.md)
+
 GitHub-flavoured Markdown rendering for [Laravel for Rust](https://laravel.com/rust), built on pulldown-cmark. It supports tables, strikethrough, task lists and footnotes. On top of that:
 
 - raw HTML is escaped by default (or stripped, or allowed);
