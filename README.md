@@ -21,7 +21,7 @@ Rust port of [jeffersongoncalves/laravel-markdown](https://github.com/jeffersong
 
 ```toml
 [dependencies]
-jg-laravel-rust-markdown = "0.2"
+jeffersongoncalves-laravel-rust-markdown = "0.2"
 ```
 
 ```rust
