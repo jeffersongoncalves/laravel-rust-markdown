@@ -12,7 +12,7 @@ keywords = ["laravel", "markdown", "gfm", "commonmark"]
 name = "laravel_rust_markdown"
 
 [dependencies]
-laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust = { version = "0.3.0", default-features = false }
 pulldown-cmark = { version = "0.13.6", default-features = false, features = ["html"] }
 
 [dev-dependencies]
